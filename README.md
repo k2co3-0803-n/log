@@ -1,5 +1,16 @@
 # log (50〜60年後の楽しみ with Shimizu) 
 
+### 2026/12/9
+I share my career plan I created as a part of a career lecture:
+
+My long-term goal is to build quantum networks that distribute entanglement directly between satellites. I’m particularly interested in how onboard quantum memories could help connect individual satellite links into a larger network.
+
+During my QIST master’s (2026–2028), I plan to deepen my understanding of light–matter interactions, quantum optics, and experimental instrument control. For my thesis, I would like to work on an optical quantum memory and measure how efficiently it stores and retrieves photonic quantum states and how long it preserves them. I will seek an internship where I can help integrate and test a satellite or optical communications payload. 
+
+During my PhD, I want to experimentally investigate how to integrate a quantum memory with a satellite’s optical terminal. My goal is to build a laboratory demonstration in which a memory preserves entanglement on one link while a second link is established. I want to take responsibility for both the optical hardware and the software that coordinates photon detection, storage, and readout. 
+
+After my PhD, I aim to join SpaceX as an embedded software or avionics engineer. I want to gain experience bringing up flight hardware, integrating satellite subsystems, and testing them under realistic mission conditions. In the longer term, I hope to apply that experience to deploying quantum communication payloads across a satellite constellation.
+
 ### 2026/12/4
 I always think about all I want to buy daily logs, but yeah my real stats the last time I wrote the daily log was almost 3 weeks ago. I feel so sorry about that so today I yeah like I have I had two lectures which is about quantum computation and the quantum programming and then we learned the Grover algorithms yeah of course I know the overview of this, but when it comes to the detail of this article and mathematical description, it's it's not easy to understand and it seems difficult to get it so I think I need to follow up the structure.
 And after the lecture me and some of my classmates spent too went to a love lottery and them that we we we we super conductor 50 µm NOM wire to the two plates. and the point is that the 50 µm is such a so small such a so so thin that once the welding laser hits the wire and it's burned and it explodes so it's neat some precise engineering by a human hunt yeah that's this a very challenging, but we are embracing this challenge is very fantastic and it's very exciting to think about the overcome this problem.
