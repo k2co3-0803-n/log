@@ -1,5 +1,11 @@
 # log (50〜60年後の楽しみ with Shimizu) 
 
+### 2026/12/10
+```
+彼からpenny stockを紹介されても多分買わないと思うけど、
+```
+Re: I reccomend buying Ifleqtion stock. I bet that neutral atom quantum computers is coming. Although I buy and sell SpaceX and Anthropic stocks. Quantum computers take time to realize.
+
 ### 2026/12/9
 I share my career plan I created as a part of a career lecture:
 
