@@ -1,5 +1,8 @@
 # log (50〜60年後の楽しみ with Shimizu) 
 
+### 2026/12/11
+Soldering a 40 micro-meter wire to a four point measurement device. 
+
 ### 2026/12/10
 ```
 彼からpenny stockを紹介されても多分買わないと思うけど、
